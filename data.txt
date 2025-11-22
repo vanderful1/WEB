@@ -1,12 +1,9 @@
 {"username":"User 3"}{"username":"User 4"}{"username":"User 45"}
 {"username":"User 5"}
-{"username":"Serega","password":"15nn5","role":"0"}
-{"username":"Serega","password":"15nn5","role":"0"}
-{"username":"Serega","password":"15nn5","role":"2"}
-{"username":"Serega","password":"15nn5","role":"0"}
-{"username":"Serega","password":"15nn5","role":"1"}
-{"username":"Витек","password":"124578","role":"2"}
-{"username":"Вася","password":"1212","role":"0"}
-{"username":"Вася","password":"12124","role":"1"}
-{"username":"","password":"121246","role":"1"}
-{"username":"Катя","password":"8898987","role":"2"}
+{"username":"alex","password":"Passw0rd!2025","role":"0"}
+{"username":"maria","password":"Secure#9876","role":"1"}
+{"username":"admin","password":"AdminKey!@#","role":"2"}
+{"username":"viktor","password":"V!t3kP@ss","role":"2"}
+{"username":"vasiliy","password":"Vasya123$","role":"0"}
+{"username":"moderator","password":"ModPass2025!","role":"1"}
+{"username":"katya","password":"K@tya8899","role":"2"}
